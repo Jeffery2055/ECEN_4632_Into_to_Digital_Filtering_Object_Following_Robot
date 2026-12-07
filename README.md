@@ -81,18 +81,18 @@ command format and implementation details.
 ![Elegoo Smart Robot Car v4.0 hardware used for the
 project.](images/figure_1.png)
 
-*Elegoo Smart Robot Car v4.0 hardware used for the project.*
+* Fig.1 Elegoo Smart Robot Car v4.0 hardware used for the project.*
 
 ![Python camera view with the red-object detection overlay and
 corresponding HSV mask.](images/figure_2.png)
 
-*Python camera view with the red-object detection overlay and
+*Fig. 2 Python camera view with the red-object detection overlay and
 corresponding HSV mask.*
 
 ![Example terminal output showing movement commands sent from
 Python.](images/figure_3.png)
 
-*Example terminal output showing movement commands sent from Python.*
+*Fig. 3 Example terminal output showing movement commands sent from Python.*
 
 ## Results
 
